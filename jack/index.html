@@ -1,0 +1,364 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+<title>Jack's Swedish Survival Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap">
+<style>
+/* Layout: a parcel. A customs-label hero (the real CN22 numbers), then the box contents as labelled stickers, then two sealed "still in transit" parcels for the portraits and the song, then a short note from Isak & Alva. */
+:root{
+  --kraft:#d8bf98;
+  --paper:#f7efe1;
+  --ink:#2a1c10;
+  --muted:#6b5641;
+  --red:#c8102e;
+  --blue:#005293;
+  --yellow:#fecc02;
+  --line:#b89b72;
+  --display:"Bagel Fat One","Arial Rounded MT Bold","Trebuchet MS",sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Courier Prime","Courier New",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --kraft:#2a2016;--paper:#3a2d20;--ink:#f3e7d3;--muted:#c4ad8e;--red:#ff5c6f;--blue:#6fb3ff;--yellow:#fecc02;--line:#5e4a35;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --kraft:#2a2016;--paper:#3a2d20;--ink:#f3e7d3;--muted:#c4ad8e;--red:#ff5c6f;--blue:#6fb3ff;--yellow:#fecc02;--line:#5e4a35;color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--kraft);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px;display:flex;flex-direction:column;gap:44px}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0}
+
+/* tape stripe = polkagris */
+.tape{height:14px;border-radius:2px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,#fff 12px 24px);opacity:.95}
+
+/* hero */
+.hero{display:flex;flex-direction:column;gap:18px}
+.to{font-family:var(--mono);font-size:15px;color:var(--muted);letter-spacing:.04em}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(46px,11vw,92px);line-height:.95;color:var(--red)}
+.hero h1 span{display:block;color:var(--ink)}
+.hero .lead{max-width:60ch;font-size:19px}
+
+.label{background:var(--paper);border:2px solid var(--ink);border-radius:4px;font-family:var(--mono);font-size:14px;display:grid;grid-template-columns:1fr 1fr;max-width:520px}
+.label > div{padding:8px 12px;border-bottom:1px solid var(--line);min-width:0}
+.label > div:nth-child(odd){border-right:1px solid var(--line)}
+.label .k{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.label .v{font-weight:700;font-variant-numeric:tabular-nums}
+.label .full{grid-column:1 / -1;border-right:0!important;border-bottom:0}
+.label .head{grid-column:1 / -1;border-right:0!important;background:var(--ink);color:var(--paper);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+
+/* section heads */
+.sec{display:flex;flex-direction:column;gap:18px}
+.sec > h2{font-family:var(--display);font-weight:400;font-size:clamp(30px,6vw,44px);line-height:1}
+.sec > .sub{color:var(--muted);max-width:60ch}
+
+/* items */
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:640px){.items{grid-template-columns:1fr}}
+.item{background:var(--paper);border-radius:6px;padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;min-width:0;border-top:6px solid var(--c,var(--red))}
+.item .sv{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.05}
+.item .say{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.item .en{font-weight:700}
+.item p{font-size:16px}
+.item .how{font-size:15px;border-top:1px dashed var(--line);padding-top:8px;color:var(--muted)}
+.item .how b{color:var(--ink)}
+
+/* sealed parcels */
+.parcels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:640px){.parcels{grid-template-columns:1fr}}
+.parcel{position:relative;background:var(--paper);border:2px dashed var(--line);border-radius:6px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.parcel h3{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.05}
+.stamp{align-self:flex-start;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);border:2px solid var(--blue);border-radius:3px;padding:3px 8px;transform:rotate(-3deg)}
+.parcel p{color:var(--muted);font-size:16px}
+.parcel .content{display:flex;flex-direction:column;gap:12px}
+.parcel .content[hidden]{display:none}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.gallery img{width:100%;border-radius:4px;display:block}
+audio{width:100%}
+
+.posters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:640px){.posters{grid-template-columns:1fr}}
+.posters figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.posters img,.posters video{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;display:block;border:6px solid var(--paper)}
+.posters figcaption{font-family:var(--mono);font-size:14px;color:var(--muted)}
+.songbox{background:var(--paper);border-radius:6px;padding:22px 20px;display:flex;flex-direction:column;gap:14px;max-width:620px}
+.songbox h3{font-family:var(--display);font-weight:400;font-size:30px;line-height:1.05;color:var(--red)}
+.songbox .by{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.lyrics{display:flex;flex-direction:column;gap:14px;font-size:16px}
+.lyrics p{white-space:pre-line}
+.lyrics .tag{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);display:block}
+details.lyr summary{cursor:pointer;font-weight:700}
+/* test + verdict */
+.panel{background:var(--paper);border-radius:6px;padding:22px 20px;display:flex;flex-direction:column;gap:16px;max-width:620px}
+.panel h3{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.1}
+.qcount{font-family:var(--mono);font-size:13px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{font:inherit;color:var(--ink);text-align:left;background:transparent;border:2px solid var(--line);border-radius:6px;padding:12px 14px;cursor:pointer;font-weight:500}
+.opt:hover:not(:disabled){border-color:var(--ink)}
+.opt.right{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 14%,transparent)}
+.opt.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent)}
+.opt:disabled{cursor:default}
+.why{font-size:15px;color:var(--muted)}
+.btn{font:inherit;font-weight:700;align-self:flex-start;background:var(--ink);color:var(--paper);border:0;border-radius:6px;padding:12px 18px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible,.opt:focus-visible,.pig:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.cert{border:3px double var(--ink);border-radius:4px;padding:22px 18px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
+.cert .small{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.cert .who{font-family:var(--display);font-size:clamp(28px,7vw,40px);line-height:1;color:var(--red)}
+.cert .rank{font-weight:700;font-size:19px}
+.rows{display:flex;flex-direction:column}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row .nm{font-weight:700;min-width:0}
+.pigs{display:flex;gap:4px}
+.pig{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;background:transparent}
+.pig.on{border-color:var(--red);background:repeating-linear-gradient(-45deg,var(--red) 0 5px,#fff 5px 10px)}
+#verdict{width:100%;min-height:150px;font-family:var(--mono);font-size:14px;background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:6px;padding:10px;resize:vertical}
+.status{font-family:var(--mono);font-size:13px;color:var(--blue);min-height:1.3em}
+/* note */
+.note{background:var(--paper);border-radius:6px;padding:24px 22px;display:flex;flex-direction:column;gap:12px;max-width:620px;transform:rotate(-.6deg)}
+.note p{font-size:18px}
+.note .sign{font-family:var(--display);font-size:26px;color:var(--red)}
+.flag{display:inline-flex;width:30px;height:20px;background:linear-gradient(var(--blue),var(--blue)) 0 0/100% 100%;position:relative;border-radius:2px;vertical-align:middle}
+.flag::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:5px;background:var(--yellow)}
+.flag::after{content:"";position:absolute;top:7.5px;left:0;right:0;height:5px;background:var(--yellow)}
+
+footer{font-family:var(--mono);font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.note{transition:transform .3s}.note:hover{transform:rotate(0)}}
+</style>
+
+<div class="wrap">
+  <div class="tape" aria-hidden="true"></div>
+
+  <header class="hero">
+    <p class="to">TO: JACK · BALLINA, NSW</p>
+    <h1>The Swedish <span>Survival Kit</span></h1>
+    <p class="lead">Hey Jack. You scanned the code, so the parcel made it. Here's what everything is and what you're supposed to do with it.</p>
+    <div class="label" aria-label="Customs label">
+      <div class="head">Customs declaration CN22 · Gift</div>
+      <div><span class="k">From</span><span class="v">Karlstad, Sweden</span></div>
+      <div><span class="k">To</span><span class="v">Ballina, NSW</span></div>
+      <div><span class="k">Contents</span><span class="v">8 items</span></div>
+      <div><span class="k">Weight</span><span class="v">0.96 kg</span></div>
+      <div class="full"><span class="k">Distance</span><span class="v">about 15,500 km as the crow flies</span></div>
+    </div>
+  </header>
+
+  <section class="sec" aria-labelledby="h-box">
+    <h2 id="h-box">What's in the box</h2>
+    <p class="sub">Every item, what it's called, how to say it, and what to do with it.</p>
+    <div class="items">
+      <article class="item" style="--c:var(--red)">
+        <span class="sv">Polkagris</span>
+        <span class="say">say: POL-ka-grees</span>
+        <span class="en">Peppermint rock from Gränna</span>
+        <p>Invented in 1859 by Amalia Eriksson, a young widow in the small town of Gränna who got a licence to make and sell sweets. Only candy made in Gränna may be called "real Gränna polkagris".</p>
+        <p class="how"><b>How:</b> crack a piece off and let it melt slowly. Biting is allowed, but it fights back.</p>
+      </article>
+      <article class="item" style="--c:var(--yellow)">
+        <span class="sv">Ahlgrens Bilar</span>
+        <span class="say">say: AHL-grens BEE-lar</span>
+        <span class="en">Marshmallow-ish candy cars</span>
+        <p>Made in Sweden since 1953. The bag calls them "Sweden's most bought car", and the joke works because the real best seller for years was a Volvo.</p>
+        <p class="how"><b>How:</b> pink, green and white taste slightly different. Arguments about the best colour are part of the experience.</p>
+      </article>
+      <article class="item" style="--c:var(--blue)">
+        <span class="sv">Kexchoklad</span>
+        <span class="say">say: KEX-shoo-klaad</span>
+        <span class="en">Chocolate wafer bars, mini size</span>
+        <p>Cloetta's chocolate-filled wafer, sold under this name since 1938. The checked wafer pattern on the bag has been there since the start.</p>
+        <p class="how"><b>How:</b> the classic Swedish hiking and skiing snack. Works just as well on the couch.</p>
+      </article>
+      <article class="item" style="--c:var(--yellow)">
+        <span class="sv">Marabou Daim</span>
+        <span class="say">say: MA-ra-boo DIME</span>
+        <span class="en">Milk chocolate with almond toffee</span>
+        <p>Marabou is the chocolate every Swede grew up with. The Daim toffee was created by Marabou in the early 1950s and was first sold as "Dajm".</p>
+        <p class="how"><b>How:</b> keep it out of the Australian sun. It will not survive a dashboard.</p>
+      </article>
+      <article class="item" style="--c:var(--red)">
+        <span class="sv">Juleskum</span>
+        <span class="say">say: YOO-le-skoom</span>
+        <span class="en">Pink foam Santas</span>
+        <p>Cloetta's Christmas foam sweets, "the original since 1967". They only show up in Swedish shops in the weeks before Christmas, so this is seasonal contraband.</p>
+        <p class="how"><b>How:</b> eat one a day as a countdown, or the whole bag tonight. Both are traditional.</p>
+      </article>
+      <article class="item" style="--c:var(--blue)">
+        <span class="sv">Osthyvel</span>
+        <span class="say">say: OOST-hü-vel</span>
+        <span class="en">The cheese slicer</span>
+        <p>Every Swedish kitchen drawer has one. It was invented in 1925 by Thor Bjørklund, a Norwegian carpenter who based it on a woodworking plane. Sweden adopted it completely.</p>
+        <p class="how"><b>How:</b> pull it across the top of a block of cheese for thin, even slices. Never cut a big chunk with a knife in front of a Swede.</p>
+      </article>
+      <article class="item" style="--c:var(--yellow)">
+        <span class="sv">Smörknivar</span>
+        <span class="say">say: SMURR-knee-var</span>
+        <span class="en">Two wooden butter knives (pine)</span>
+        <p>For the Swedish open sandwich, the smörgås: bread, butter, then cheese from the slicer. Wood is gentle on the bread and doesn't scratch the butter tub.</p>
+        <p class="how"><b>How:</b> butter, then cheese, then nothing on top. That's breakfast.</p>
+      </article>
+      <article class="item" style="--c:var(--red)">
+        <span class="sv">Disktrasa</span>
+        <span class="say">say: DISK-traa-sa</span>
+        <span class="en">The Swedish dishcloth, 4-pack</span>
+        <p>A Swedish invention: the cellulose sponge cloth was developed in 1949 by the engineer Curt Lindquist. It soaks up many times its own weight and goes stiff when dry, which is normal.</p>
+        <p class="how"><b>How:</b> wet it and wipe. Put it in the dishwasher or washing machine when it needs a clean.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-edition">
+    <h2 id="h-edition">Jack, the Swedish edition</h2>
+    <p class="sub">We had you naturalised. These are the official portraits.</p>
+    <div class="posters">
+      <figure><video src="jack-midsommar.mp4" poster="img/jack-1-midsommar.jpg" controls playsinline loop preload="none"></video><figcaption>Midsummer, Byron style. The bouncing boots finally found their purpose. Press play.</figcaption></figure>
+      <figure><img src="img/jack-2-viking.jpg" alt="Viking surfer. Abs by henna pen." loading="lazy"><figcaption>Viking surfer. Abs by henna pen.</figcaption></figure>
+      <figure><img src="img/jack-3-lucia.jpg" alt="Sankta Lucia and min lilla korv." loading="lazy"><figcaption>Sankta Lucia and min lilla korv.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-song">
+    <h2 id="h-song">Your song</h2>
+    <p class="sub">Written for you, recorded by a machine, meant by us.</p>
+    <div class="songbox">
+      <h3>Min Lilla Korv</h3>
+      <span class="by">For Jack · 2:30</span>
+      <audio controls preload="none" src="min-lilla-korv.mp3"></audio>
+      <details class="lyr" open><summary>Lyrics</summary><div class="lyrics"><p><span class="tag">Verse 1</span>Twenty-twenty, Byron Bay, the world was closing down
+A hostel they called Nomads in the middle of the town
+You came bouncing down the hallway on your spring-loaded shoes
+And I knew right there and then I had nothing left to lose</p><p><span class="tag">Verse 2</span>We drew you up a six-pack with a henna pen
+You paddled out so proud, mate, you were ten out of ten
+Then running through the main street without a single thread
+Straight back to the hostel, that&#x27;s the legend, like I said</p><p><span class="tag">Pre-Chorus</span>Built like a statue, soft as a summer breeze
+Heart of gold, mate, you put us all at ease</p><p><span class="tag">Chorus</span>Min lilla korv, min lilla korv
+Half a world away but I can hear you call
+Min lilla korv, min lilla korv
+The kindest man I know, the best of us all
+Oh-oh, Sweden misses you
+Oh-oh, min lilla korv</p><p><span class="tag">Verse 3</span>You learned the words in Swedish, you sang them out of key
+The songs we played that summer still take me to the sea
+It&#x27;s been too many winters and we call too little, true
+But one of my best friends on this earth is you</p><p><span class="tag">Chorus</span>Min lilla korv, min lilla korv
+Half a world away but I can hear you call
+Min lilla korv, min lilla korv
+The kindest man I know, the best of us all
+Oh-oh, Sweden misses you
+Oh-oh, min lilla korv</p><p><span class="tag">Outro</span>So slice the cheese and eat the candy
+Skål, Jack. Min lilla korv.</p></div></details>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-test">
+    <h2 id="h-test">The Swedish citizenship test</h2>
+    <p class="sub">Seven questions. Everything you need is on this page, so cheating is encouraged.</p>
+    <div class="panel" id="quiz" aria-live="polite"></div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-verdict">
+    <h2 id="h-verdict">Rate the candy</h2>
+    <p class="sub">Taste, then judge. One striped circle is "never again", five is "send more".</p>
+    <div class="panel">
+      <div class="rows" id="rows"></div>
+      <h3>Send us your verdict</h3>
+      <p class="why">Your ratings stay on this phone. To tell us, copy the verdict and text it to Isak.</p>
+      <textarea id="verdict" readonly aria-label="Your verdict as text"></textarea>
+      <button class="btn" type="button" id="copy">Copy my verdict</button>
+      <span class="status" id="status" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <section class="note" aria-label="A note from Isak and Alva">
+    <p>We wanted to send a bit of Sweden your way. Miss you, mate. Eat the candy, slice some cheese, and think of us when you do.</p>
+    <p class="sign">Isak &amp; Alva <span class="flag" aria-hidden="true"></span></p>
+  </section>
+
+  <div class="tape" aria-hidden="true"></div>
+  <footer>Packed in Karlstad, Sweden · November 2026</footer>
+</div>
+
+<script>
+(function(){
+var WHO="Jack", KEY="kit-jack-v1";
+var Q=[
+ {q:"Who invented polkagris, the red and white peppermint rock?",o:["Amalia Eriksson, a widow in Gränna, in 1859","A Viking called Polka, around the year 900","IKEA, in 1985"],a:0,w:"She got a licence to make and sell sweets in Gränna in 1859."},
+ {q:"The bag says \"Sweden's most bought car\". What is it?",o:["A Volvo V70","A Saab 900","A chewy candy car, Ahlgrens Bilar"],a:2,w:"Made since 1953. The real best-selling car was a Volvo for years."},
+ {q:"Who invented the cheese slicer?",o:["A Swedish king who hated thick slices","A Norwegian carpenter, in 1925","A Danish dairy, in 1960"],a:1,w:"Thor Bjørklund based it on a woodworking plane. Sweden adopted it completely."},
+ {q:"You are handed a block of cheese in front of a Swede. What do you do?",o:["Cut off a big chunk with a knife","Bite it","Pull the slicer across the top for a thin, even slice"],a:2,w:"Anything else and the room goes quiet."},
+ {q:"Your new dishcloth has dried stiff as a board. What happened?",o:["Nothing. That's normal, just wet it","It's broken, throw it away","It's a cracker, eat it"],a:0,w:"The Swedish sponge cloth dates from 1949 and always dries hard."},
+ {q:"When can you buy Juleskum, the pink foam Santas, in Sweden?",o:["All year round","Only in the weeks before Christmas","Only at midsummer"],a:1,w:"Which makes your bag seasonal contraband."},
+ {q:"What does \"min lilla korv\" mean?",o:["My little sausage","My big brother","Cheers, mate"],a:0,w:"You have been saying it for years. Now it has a song."}
+];
+var ITEMS=["Polkagris","Ahlgrens Bilar","Kexchoklad","Marabou Daim","Juleskum"];
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var S=load(); if(!S.r)S.r={}; if(typeof S.i!=="number"){S.i=0;S.score=0}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+var quiz=document.getElementById("quiz");
+function rank(n){return n>=7?"Full citizenship. Welcome home.":n>=5?"Permanent residency. Lagom good.":n>=3?"Tourist visa. Read the page again.":"Deported to Denmark."}
+function showQ(){
+  quiz.textContent="";
+  if(S.i>=Q.length){
+    var c=el("div","cert");
+    c.appendChild(el("span","small","Kingdom of Sweden · certificate"));
+    c.appendChild(el("span","who",WHO));
+    c.appendChild(el("span","rank",S.score+" out of "+Q.length+" correct"));
+    c.appendChild(el("span",null,rank(S.score)));
+    c.appendChild(el("span","small","Signed: Isak & Alva, Karlstad"));
+    quiz.appendChild(c);
+    var again=el("button","btn ghost","Take the test again");again.type="button";
+    again.onclick=function(){S.i=0;S.score=0;save();showQ();verdict()};
+    quiz.appendChild(again);return;
+  }
+  var q=Q[S.i];
+  quiz.appendChild(el("span","qcount","Question "+(S.i+1)+" of "+Q.length));
+  quiz.appendChild(el("h3",null,q.q));
+  var opts=el("div","opts");quiz.appendChild(opts);
+  var why=el("p","why");
+  q.o.forEach(function(text,k){
+    var b=el("button","opt",text);b.type="button";
+    b.onclick=function(){
+      Array.prototype.forEach.call(opts.children,function(x,j){x.disabled=true;if(j===q.a)x.classList.add("right")});
+      if(k===q.a){S.score++}else{b.classList.add("wrong")}
+      why.textContent=(k===q.a?"Correct. ":"Not quite. ")+q.w;
+      var next=el("button","btn",S.i+1<Q.length?"Next question":"See my result");next.type="button";
+      next.onclick=function(){S.i++;save();showQ();verdict()};
+      quiz.appendChild(next);next.focus();
+    };
+    opts.appendChild(b);
+  });
+  quiz.appendChild(why);
+}
+var rows=document.getElementById("rows"),out=document.getElementById("verdict"),st=document.getElementById("status");
+function drawRows(){
+  rows.textContent="";
+  ITEMS.forEach(function(name){
+    var row=el("div","row");row.appendChild(el("span","nm",name));
+    var pigs=el("div","pigs");pigs.setAttribute("role","group");pigs.setAttribute("aria-label","Rating for "+name);
+    for(var n=1;n<=5;n++){(function(n){
+      var b=el("button","pig"+((S.r[name]||0)>=n?" on":""));b.type="button";
+      b.setAttribute("aria-label",n+" out of 5");b.setAttribute("aria-pressed",String((S.r[name]||0)===n));
+      b.onclick=function(){S.r[name]=(S.r[name]===n?0:n);save();drawRows();verdict()};
+      pigs.appendChild(b);
+    })(n)}
+    row.appendChild(pigs);rows.appendChild(row);
+  });
+}
+function verdict(){
+  var lines=["OFFICIAL VERDICT from "+WHO,""];
+  ITEMS.forEach(function(n){lines.push(n+": "+(S.r[n]?S.r[n]+"/5":"not tasted yet"))});
+  var rated=ITEMS.filter(function(n){return S.r[n]});
+  if(rated.length){var best=rated.slice().sort(function(a,b){return S.r[b]-S.r[a]})[0];lines.push("","Winner: "+best)}
+  if(S.i>=Q.length)lines.push("Citizenship test: "+S.score+"/"+Q.length+". "+rank(S.score));
+  out.value=lines.join("\n");
+}
+document.getElementById("copy").onclick=function(){
+  var fb=function(){out.focus();out.select();st.textContent="Text selected. Copy it and send it to Isak."};
+  try{navigator.clipboard.writeText(out.value).then(function(){st.textContent="Copied. Now text it to Isak."},fb)}catch(e){fb()}
+};
+showQ();drawRows();verdict();
+})();
+</script>
+
+</body></html>
